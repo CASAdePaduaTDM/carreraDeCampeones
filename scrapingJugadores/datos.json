@@ -1,46 +1,9 @@
 {
-  "ultimaActualizacion": "2026-11-30T22:22:30.896Z",
-  "mesActual": 11,
+  "ultimaActualizacion": "2026-12-02T06:57:15.888Z",
+  "mesActual": 12,
   "anioActual": 2026,
-  "nombreMes": "Noviembre",
-  "rankingMesActual": [
-    {
-      "idJugador": "16118",
-      "mes": 11,
-      "anio": 2026,
-      "puntosTotales": 40,
-      "nombreJugador": "Rienda, Javier",
-      "categoria": "5º",
-      "puesto": 1
-    },
-    {
-      "idJugador": "24731",
-      "mes": 11,
-      "anio": 2026,
-      "puntosTotales": 20,
-      "nombreJugador": "Fernández, Pelu",
-      "categoria": "5º",
-      "puesto": 2
-    },
-    {
-      "idJugador": "25786",
-      "mes": 11,
-      "anio": 2026,
-      "puntosTotales": 20,
-      "nombreJugador": "Bonavita, Fernando Damian",
-      "categoria": "5º",
-      "puesto": 3
-    },
-    {
-      "idJugador": "20942",
-      "mes": 11,
-      "anio": 2026,
-      "puntosTotales": 8,
-      "nombreJugador": "Teijeiro, Christian",
-      "categoria": "6º",
-      "puesto": 4
-    }
-  ],
+  "nombreMes": "Diciembre",
+  "rankingMesActual": [],
   "rankingHistorico": [
     {
       "idJugador": "2321",
@@ -2711,12 +2674,6 @@
       "nombreJugador": "Garcia, Nicolas",
       "activo": true,
       "categoria": "4º"
-    },
-    {
-      "idJugador": "16617",
-      "nombreJugador": "Gerpe, Santiago Damián",
-      "activo": true,
-      "categoria": "3º"
     },
     {
       "idJugador": "23770",
