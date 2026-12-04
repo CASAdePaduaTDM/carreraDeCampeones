@@ -1,9 +1,19 @@
 {
-  "ultimaActualizacion": "2026-12-03T11:23:26.491Z",
+  "ultimaActualizacion": "2026-12-04T18:08:18.112Z",
   "mesActual": 12,
   "anioActual": 2026,
   "nombreMes": "Diciembre",
-  "rankingMesActual": [],
+  "rankingMesActual": [
+    {
+      "idJugador": "25786",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 20,
+      "nombreJugador": "Bonavita, Fernando Damian",
+      "categoria": "5º",
+      "puesto": 1
+    }
+  ],
   "rankingHistorico": [
     {
       "idJugador": "2321",
@@ -1128,6 +1138,14 @@
     {
       "idJugador": "25786",
       "mes": 11,
+      "anio": 2026,
+      "puntosTotales": 20,
+      "nombreJugador": "Bonavita, Fernando Damian",
+      "categoria": "5º"
+    },
+    {
+      "idJugador": "25786",
+      "mes": 12,
       "anio": 2026,
       "puntosTotales": 20,
       "nombreJugador": "Bonavita, Fernando Damian",
@@ -2590,6 +2608,15 @@
       "mes": 11,
       "anio": 2026,
       "puesto": 3,
+      "idJugador": "25786",
+      "puntosTotales": 20,
+      "nombreJugador": "Bonavita, Fernando Damian",
+      "categoria": "5º"
+    },
+    {
+      "mes": 12,
+      "anio": 2026,
+      "puesto": 1,
       "idJugador": "25786",
       "puntosTotales": 20,
       "nombreJugador": "Bonavita, Fernando Damian",
