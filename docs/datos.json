@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-05T18:11:10.719Z",
+  "ultimaActualizacion": "2026-12-06T18:05:09.534Z",
   "mesActual": 12,
   "anioActual": 2026,
   "nombreMes": "Diciembre",
@@ -12,6 +12,15 @@
       "nombreJugador": "Bonavita, Fernando Damian",
       "categoria": "5º",
       "puesto": 1
+    },
+    {
+      "idJugador": "29059",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 10,
+      "nombreJugador": "Manrique, Lautaro Gabriel",
+      "categoria": "6º",
+      "puesto": 2
     }
   ],
   "rankingHistorico": [
@@ -1712,6 +1721,14 @@
       "categoria": "6º"
     },
     {
+      "idJugador": "29059",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 10,
+      "nombreJugador": "Manrique, Lautaro Gabriel",
+      "categoria": "6º"
+    },
+    {
       "idJugador": "29078",
       "mes": 2,
       "anio": 2026,
@@ -2621,6 +2638,15 @@
       "puntosTotales": 20,
       "nombreJugador": "Bonavita, Fernando Damian",
       "categoria": "5º"
+    },
+    {
+      "mes": 12,
+      "anio": 2026,
+      "puesto": 2,
+      "idJugador": "29059",
+      "puntosTotales": 10,
+      "nombreJugador": "Manrique, Lautaro Gabriel",
+      "categoria": "6º"
     }
   ],
   "jugadores": [
