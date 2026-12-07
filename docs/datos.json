@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-06T18:05:09.534Z",
+  "ultimaActualizacion": "2026-12-07T22:52:40.191Z",
   "mesActual": 12,
   "anioActual": 2026,
   "nombreMes": "Diciembre",
@@ -21,6 +21,15 @@
       "nombreJugador": "Manrique, Lautaro Gabriel",
       "categoria": "6º",
       "puesto": 2
+    },
+    {
+      "idJugador": "16617",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 8,
+      "nombreJugador": "Gerpe, Santiago Damián",
+      "categoria": "3º",
+      "puesto": 3
     }
   ],
   "rankingHistorico": [
@@ -413,6 +422,14 @@
       "mes": 5,
       "anio": 2026,
       "puntosTotales": 90,
+      "nombreJugador": "Gerpe, Santiago Damián",
+      "categoria": "3º"
+    },
+    {
+      "idJugador": "16617",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 8,
       "nombreJugador": "Gerpe, Santiago Damián",
       "categoria": "3º"
     },
@@ -2647,6 +2664,15 @@
       "puntosTotales": 10,
       "nombreJugador": "Manrique, Lautaro Gabriel",
       "categoria": "6º"
+    },
+    {
+      "mes": 12,
+      "anio": 2026,
+      "puesto": 3,
+      "idJugador": "16617",
+      "puntosTotales": 8,
+      "nombreJugador": "Gerpe, Santiago Damián",
+      "categoria": "3º"
     }
   ],
   "jugadores": [
