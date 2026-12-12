@@ -1,24 +1,24 @@
 {
-  "ultimaActualizacion": "2026-12-11T02:43:38.298Z",
+  "ultimaActualizacion": "2026-12-12T02:32:12.616Z",
   "mesActual": 12,
   "anioActual": 2026,
   "nombreMes": "Diciembre",
   "rankingMesActual": [
+    {
+      "idJugador": "25786",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 40,
+      "nombreJugador": "Bonavita, Fernando Damian",
+      "categoria": "5º",
+      "puesto": 1
+    },
     {
       "idJugador": "16118",
       "mes": 12,
       "anio": 2026,
       "puntosTotales": 20,
       "nombreJugador": "Rienda, Javier",
-      "categoria": "5º",
-      "puesto": 1
-    },
-    {
-      "idJugador": "25786",
-      "mes": 12,
-      "anio": 2026,
-      "puntosTotales": 20,
-      "nombreJugador": "Bonavita, Fernando Damian",
       "categoria": "5º",
       "puesto": 2
     },
@@ -1199,7 +1199,7 @@
       "idJugador": "25786",
       "mes": 12,
       "anio": 2026,
-      "puntosTotales": 20,
+      "puntosTotales": 40,
       "nombreJugador": "Bonavita, Fernando Damian",
       "categoria": "5º"
     },
@@ -2685,18 +2685,18 @@
       "mes": 12,
       "anio": 2026,
       "puesto": 1,
-      "idJugador": "16118",
-      "puntosTotales": 20,
-      "nombreJugador": "Rienda, Javier",
+      "idJugador": "25786",
+      "puntosTotales": 40,
+      "nombreJugador": "Bonavita, Fernando Damian",
       "categoria": "5º"
     },
     {
       "mes": 12,
       "anio": 2026,
       "puesto": 2,
-      "idJugador": "25786",
+      "idJugador": "16118",
       "puntosTotales": 20,
-      "nombreJugador": "Bonavita, Fernando Damian",
+      "nombreJugador": "Rienda, Javier",
       "categoria": "5º"
     },
     {
