@@ -1,9 +1,18 @@
 {
-  "ultimaActualizacion": "2026-12-13T01:17:32.577Z",
+  "ultimaActualizacion": "2026-12-23T17:07:03.247Z",
   "mesActual": 12,
   "anioActual": 2026,
   "nombreMes": "Diciembre",
   "rankingMesActual": [
+    {
+      "idJugador": "29059",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 60,
+      "nombreJugador": "Manrique, Lautaro Gabriel",
+      "categoria": "6º",
+      "puesto": 1
+    },
     {
       "idJugador": "25786",
       "mes": 12,
@@ -11,7 +20,16 @@
       "puntosTotales": 40,
       "nombreJugador": "Bonavita, Fernando Damian",
       "categoria": "5º",
-      "puesto": 1
+      "puesto": 2
+    },
+    {
+      "idJugador": "29257",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 28,
+      "nombreJugador": "Puzone, Fabio",
+      "categoria": "8º",
+      "puesto": 3
     },
     {
       "idJugador": "16118",
@@ -20,16 +38,16 @@
       "puntosTotales": 20,
       "nombreJugador": "Rienda, Javier",
       "categoria": "5º",
-      "puesto": 2
+      "puesto": 4
     },
     {
-      "idJugador": "29059",
+      "idJugador": "20706",
       "mes": 12,
       "anio": 2026,
-      "puntosTotales": 10,
-      "nombreJugador": "Manrique, Lautaro Gabriel",
+      "puntosTotales": 14,
+      "nombreJugador": "Cazal Rivera, Victor Ismael",
       "categoria": "6º",
-      "puesto": 3
+      "puesto": 5
     },
     {
       "idJugador": "16617",
@@ -38,16 +56,16 @@
       "puntosTotales": 8,
       "nombreJugador": "Gerpe, Santiago Damián",
       "categoria": "4º",
-      "puesto": 4
+      "puesto": 6
     },
     {
-      "idJugador": "29257",
+      "idJugador": "24704",
       "mes": 12,
       "anio": 2026,
       "puntosTotales": 8,
-      "nombreJugador": "Puzone, Fabio",
-      "categoria": "8º",
-      "puesto": 5
+      "nombreJugador": "Josid, Jorge Anibal",
+      "categoria": "6º",
+      "puesto": 7
     }
   ],
   "rankingHistorico": [
@@ -548,6 +566,14 @@
       "categoria": "6º"
     },
     {
+      "idJugador": "20706",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 14,
+      "nombreJugador": "Cazal Rivera, Victor Ismael",
+      "categoria": "6º"
+    },
+    {
       "idJugador": "20942",
       "mes": 12,
       "anio": 2025,
@@ -944,6 +970,14 @@
       "mes": 10,
       "anio": 2026,
       "puntosTotales": 10,
+      "nombreJugador": "Josid, Jorge Anibal",
+      "categoria": "6º"
+    },
+    {
+      "idJugador": "24704",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 8,
       "nombreJugador": "Josid, Jorge Anibal",
       "categoria": "6º"
     },
@@ -1767,7 +1801,7 @@
       "idJugador": "29059",
       "mes": 12,
       "anio": 2026,
-      "puntosTotales": 10,
+      "puntosTotales": 60,
       "nombreJugador": "Manrique, Lautaro Gabriel",
       "categoria": "6º"
     },
@@ -2023,7 +2057,7 @@
       "idJugador": "29257",
       "mes": 12,
       "anio": 2026,
-      "puntosTotales": 8,
+      "puntosTotales": 28,
       "nombreJugador": "Puzone, Fabio",
       "categoria": "8º"
     },
@@ -2685,6 +2719,15 @@
       "mes": 12,
       "anio": 2026,
       "puesto": 1,
+      "idJugador": "29059",
+      "puntosTotales": 60,
+      "nombreJugador": "Manrique, Lautaro Gabriel",
+      "categoria": "6º"
+    },
+    {
+      "mes": 12,
+      "anio": 2026,
+      "puesto": 2,
       "idJugador": "25786",
       "puntosTotales": 40,
       "nombreJugador": "Bonavita, Fernando Damian",
@@ -2693,20 +2736,11 @@
     {
       "mes": 12,
       "anio": 2026,
-      "puesto": 2,
-      "idJugador": "16118",
-      "puntosTotales": 20,
-      "nombreJugador": "Rienda, Javier",
-      "categoria": "5º"
-    },
-    {
-      "mes": 12,
-      "anio": 2026,
       "puesto": 3,
-      "idJugador": "29059",
-      "puntosTotales": 10,
-      "nombreJugador": "Manrique, Lautaro Gabriel",
-      "categoria": "6º"
+      "idJugador": "29257",
+      "puntosTotales": 28,
+      "nombreJugador": "Puzone, Fabio",
+      "categoria": "8º"
     }
   ],
   "jugadores": [
@@ -2735,12 +2769,6 @@
       "categoria": "8º"
     },
     {
-      "idJugador": "15631",
-      "nombreJugador": "Belsito, Martin Miguel",
-      "activo": true,
-      "categoria": "7º"
-    },
-    {
       "idJugador": "25786",
       "nombreJugador": "Bonavita, Fernando Damian",
       "activo": true,
@@ -2757,12 +2785,6 @@
       "nombreJugador": "Cazal Rivera, Victor Ismael",
       "activo": true,
       "categoria": "6º"
-    },
-    {
-      "idJugador": "14068",
-      "nombreJugador": "Fernandez, Emanuel",
-      "activo": true,
-      "categoria": "1º"
     },
     {
       "idJugador": "24731",
@@ -2903,12 +2925,6 @@
       "categoria": "8º"
     },
     {
-      "idJugador": "14180",
-      "nombreJugador": "Stefanini, Sebastian",
-      "activo": true,
-      "categoria": "2º"
-    },
-    {
       "idJugador": "29467",
       "nombreJugador": "Suarez, Marcos",
       "activo": true,
@@ -2977,12 +2993,6 @@
     {
       "idJugador": "29964",
       "nombreJugador": "Pomarolli, Valentino",
-      "activo": true,
-      "categoria": "8º"
-    },
-    {
-      "idJugador": "30016",
-      "nombreJugador": "Mambrin, Ignacio",
       "activo": true,
       "categoria": "8º"
     },
