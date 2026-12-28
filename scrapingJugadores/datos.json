@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-27T16:22:32.855Z",
+  "ultimaActualizacion": "2026-12-28T20:10:11.115Z",
   "mesActual": 12,
   "anioActual": 2026,
   "nombreMes": "Diciembre",
@@ -8,7 +8,7 @@
       "idJugador": "29059",
       "mes": 12,
       "anio": 2026,
-      "puntosTotales": 60,
+      "puntosTotales": 70,
       "nombreJugador": "Manrique, Lautaro Gabriel",
       "categoria": "6º",
       "puesto": 1
@@ -17,7 +17,7 @@
       "idJugador": "25786",
       "mes": 12,
       "anio": 2026,
-      "puntosTotales": 40,
+      "puntosTotales": 48,
       "nombreJugador": "Bonavita, Fernando Damian",
       "categoria": "5º",
       "puesto": 2
@@ -59,13 +59,31 @@
       "puesto": 6
     },
     {
+      "idJugador": "22200",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 8,
+      "nombreJugador": "Borrell, Joaquin",
+      "categoria": "3º",
+      "puesto": 7
+    },
+    {
       "idJugador": "24704",
       "mes": 12,
       "anio": 2026,
       "puntosTotales": 8,
       "nombreJugador": "Josid, Jorge Anibal",
       "categoria": "6º",
-      "puesto": 7
+      "puesto": 8
+    },
+    {
+      "idJugador": "24731",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 8,
+      "nombreJugador": "Fernández, Pelu",
+      "categoria": "5º",
+      "puesto": 9
     }
   ],
   "rankingHistorico": [
@@ -702,6 +720,14 @@
       "categoria": "3º"
     },
     {
+      "idJugador": "22200",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 8,
+      "nombreJugador": "Borrell, Joaquin",
+      "categoria": "3º"
+    },
+    {
       "idJugador": "22451",
       "mes": 2,
       "anio": 2026,
@@ -1054,6 +1080,14 @@
       "categoria": "5º"
     },
     {
+      "idJugador": "24731",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 8,
+      "nombreJugador": "Fernández, Pelu",
+      "categoria": "5º"
+    },
+    {
       "idJugador": "25518",
       "mes": 4,
       "anio": 2026,
@@ -1233,7 +1267,7 @@
       "idJugador": "25786",
       "mes": 12,
       "anio": 2026,
-      "puntosTotales": 40,
+      "puntosTotales": 48,
       "nombreJugador": "Bonavita, Fernando Damian",
       "categoria": "5º"
     },
@@ -1801,7 +1835,7 @@
       "idJugador": "29059",
       "mes": 12,
       "anio": 2026,
-      "puntosTotales": 60,
+      "puntosTotales": 70,
       "nombreJugador": "Manrique, Lautaro Gabriel",
       "categoria": "6º"
     },
@@ -2720,7 +2754,7 @@
       "anio": 2026,
       "puesto": 1,
       "idJugador": "29059",
-      "puntosTotales": 60,
+      "puntosTotales": 70,
       "nombreJugador": "Manrique, Lautaro Gabriel",
       "categoria": "6º"
     },
@@ -2729,7 +2763,7 @@
       "anio": 2026,
       "puesto": 2,
       "idJugador": "25786",
-      "puntosTotales": 40,
+      "puntosTotales": 48,
       "nombreJugador": "Bonavita, Fernando Damian",
       "categoria": "5º"
     },
