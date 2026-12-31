@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T19:46:44.107Z",
+  "ultimaActualizacion": "2026-12-31T17:22:56.658Z",
   "mesActual": 12,
   "anioActual": 2026,
   "nombreMes": "Diciembre",
@@ -50,13 +50,22 @@
       "puesto": 5
     },
     {
+      "idJugador": "24731",
+      "mes": 12,
+      "anio": 2026,
+      "puntosTotales": 18,
+      "nombreJugador": "Fernández, Pelu",
+      "categoria": "5º",
+      "puesto": 6
+    },
+    {
       "idJugador": "16617",
       "mes": 12,
       "anio": 2026,
       "puntosTotales": 12,
       "nombreJugador": "Gerpe, Santiago Damián",
       "categoria": "4º",
-      "puesto": 6
+      "puesto": 7
     },
     {
       "idJugador": "12062",
@@ -65,7 +74,7 @@
       "puntosTotales": 8,
       "nombreJugador": "Flama, Cristian Raul",
       "categoria": "5º",
-      "puesto": 7
+      "puesto": 8
     },
     {
       "idJugador": "22200",
@@ -74,7 +83,7 @@
       "puntosTotales": 8,
       "nombreJugador": "Borrell, Joaquin",
       "categoria": "3º",
-      "puesto": 8
+      "puesto": 9
     },
     {
       "idJugador": "24704",
@@ -83,15 +92,6 @@
       "puntosTotales": 8,
       "nombreJugador": "Josid, Jorge Anibal",
       "categoria": "6º",
-      "puesto": 9
-    },
-    {
-      "idJugador": "24731",
-      "mes": 12,
-      "anio": 2026,
-      "puntosTotales": 8,
-      "nombreJugador": "Fernández, Pelu",
-      "categoria": "5º",
       "puesto": 10
     },
     {
@@ -1118,7 +1118,7 @@
       "idJugador": "24731",
       "mes": 12,
       "anio": 2026,
-      "puntosTotales": 8,
+      "puntosTotales": 18,
       "nombreJugador": "Fernández, Pelu",
       "categoria": "5º"
     },
